@@ -1,6 +1,6 @@
 # Web Uygulamalarında Manuel Keşif ve Framework Analizi
 
-> [!info] CyberSec-Vault — Knowledge Base
+>  CyberSec-Vault — Knowledge Base
 > **Alan:** Web uygulaması güvenliği / Information Gathering
 >
 > **Konular:** Manual Reconnaissance, kaynak kodu inceleme, gizli URL keşfi, HTML yorumları, dosya yolları, Directory Listing, Technology Fingerprinting, framework sürümleri, Change Log, varsayılan yapılandırmalar ve yedek dosya sızıntıları.
